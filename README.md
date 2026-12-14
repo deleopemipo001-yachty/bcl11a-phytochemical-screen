@@ -1,4 +1,5 @@
 Natural BCL11A Inhibitors for HbF Reactivation
+
 A computational drug-discovery screen of African medicinal plants for fetal haemoglobin-inducing leads
 
 Molecular docking, protein–ligand interaction profiling and ADMET prediction of 40 phytochemicals from Cajanus cajan and Zanthoxylum chalybeum against BCL11A — the master transcriptional repressor of fetal haemoglobin (HbF) — as an affordable, natural-product route to HbF reactivation in sickle cell disease.
