@@ -11,13 +11,8 @@ Presented at the **Sickle Cell Disease African Scientific Symposium 2026** (Xcen
 📄 **Paper:** [ResearchGate](https://www.researchgate.net/publication/411116150_Natural_BCL11A_Inhibitors_for_HbF_Reactivation_A_Computational_Drug-Discovery_Screen_of_African_Medicinal_Plants_for_Fetal_Hemoglobin-Inducing_Leads)
 🖼️ **Poster:** [`docs/XCENE_Poster.pdf`](docs/XCENE_Poster.pdf)
 
-<p align="center">
-  <a href="docs/XCENE_Poster.pdf">
-    <img src="docs/poster-preview.png" alt="Natural BCL11A Inhibitors for HbF Reactivation — symposium poster" width="750">
-  </a>
-  <br>
-  <sub><i>Click the poster for the full-resolution PDF.</i></sub>
-</p>
+<img width="1600" height="2262" alt="poster-preview" src="https://github.com/user-attachments/assets/3809bfad-bf33-4e8e-ad38-b99fee72a3d0" />
+
 
 ---
 
