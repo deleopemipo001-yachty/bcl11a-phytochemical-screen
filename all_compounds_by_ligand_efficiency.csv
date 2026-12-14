@@ -1,0 +1,41 @@
+compound,plant,pubchem_cid,smiles,binding_affinity_kcal_mol,molecular_weight,heavy_atoms,clogp,hbd,hba,tpsa,rotatable_bonds,lipinski_violations,ligand_efficiency
+Limonene,Zanthoxylum chalybeum,22311,CC1=CCC(CC1)C(=C)C,-4.8,136.24,10,3.31,0,0,0.0,1,0,-0.48
+Coumarin,Zanthoxylum chalybeum,323,C1=CC=C2C(=C1)C=CC(=O)O2,-5.0,146.14,11,1.79,0,2,30.21,0,0,-0.4545
+Xanthotoxin,Zanthoxylum chalybeum,4114,COC1=C2C(=CC3=C1OC=C3)C=CC(=O)O2,-5.9,216.19,16,2.55,0,4,52.58,1,0,-0.3688
+Seselin,Zanthoxylum chalybeum,68229,CC1(C=CC2=C(O1)C=CC3=C2OC(=O)C=C3)C,-6.1,228.25,17,2.98,0,3,39.44,0,0,-0.3588
+Marmesin,Zanthoxylum chalybeum,334704,CC(C)([C@@H]1CC2=C(O1)C=C3C(=C2)C=CC(=O)O3)O,-6.4,246.26,18,1.87,1,4,59.67,1,0,-0.3556
+Apigenin,Cajanus cajan,5280443,C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O,-7.1,270.24,20,2.58,3,5,90.9,1,0,-0.355
+Luteolin,Cajanus cajan,5280445,C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O,-7.4,286.24,21,2.28,4,6,111.13,1,0,-0.3524
+Canthin-6-one,Zanthoxylum chalybeum,97176,C1=CC=C2C(=C1)C3=C4N2C(=O)C=CC4=NC=C3,-5.9,220.23,17,2.44,0,2,34.37,0,0,-0.3471
+Dictamnine,Zanthoxylum chalybeum,68085,COC1=C2C=COC2=NC3=CC=CC=C31,-5.2,199.21,15,2.99,0,3,35.26,1,0,-0.3467
+Naringenin,Cajanus cajan,439246,C1[C@H](OC2=CC(=CC(=C2C1=O)O)O)C3=CC=C(C=C3)O,-6.8,272.26,20,2.51,3,5,86.99,1,0,-0.34
+Epicatechin,Cajanus cajan,72276,C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O,-7.1,290.27,21,1.55,5,6,110.38,1,0,-0.3381
+Daidzein,Cajanus cajan,5281708,C1=CC(=CC=C1C2=COC3=C(C2=O)C=CC(=C3)O)O,-6.4,254.24,19,2.87,2,4,70.67,1,0,-0.3368
+Quercetin,Cajanus cajan,5280343,C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O,-7.4,302.24,22,1.99,5,7,131.36,1,0,-0.3364
+Myricetin,Cajanus cajan,5281672,C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O,-7.6,318.24,23,1.69,6,8,151.59,1,1,-0.3304
+Imperatorin,Zanthoxylum chalybeum,10212,CC(=CCOC1=C2C(=CC3=C1OC=C3)C=CC(=O)O2)C,-6.6,270.28,20,3.88,0,4,52.58,3,0,-0.33
+Catechin,Cajanus cajan,9064,C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O,-6.9,290.27,21,1.55,5,6,110.38,1,0,-0.3286
+Genistein,Cajanus cajan,5280961,C1=CC(=CC=C1C2=COC3=CC(=CC(=C3C2=O)O)O)O,-6.5,270.24,20,2.58,3,5,90.9,1,0,-0.325
+Bergapten,Zanthoxylum chalybeum,2355,COC1=C2C=CC(=O)OC2=CC3=C1C=CO3,-5.2,216.19,16,2.55,0,4,52.58,1,0,-0.325
+Kaempferol,Cajanus cajan,5280863,C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O,-6.8,286.24,21,2.28,4,6,111.13,1,0,-0.3238
+Formononetin,Cajanus cajan,5280378,COC1=CC=C(C=C1)C2=COC3=C(C2=O)C=CC(=C3)O,-6.3,268.27,20,3.17,1,4,59.67,2,0,-0.315
+Rutaecarpine,Zanthoxylum chalybeum,65752,C1CN2C(=NC3=CC=CC=C3C2=O)C4=C1C5=CC=CC=C5N4,-6.9,287.32,22,3.1,1,2,50.68,0,0,-0.3136
+Pinostrobin,Cajanus cajan,73201,COC1=CC(=C2C(=O)C[C@H](OC2=C1)C3=CC=CC=C3)O,-6.2,270.28,20,3.11,1,4,55.76,2,0,-0.31
+Heraclenin,Zanthoxylum chalybeum,458010,CC1([C@H](O1)COC2=C3C(=CC4=C2OC=C4)C=CC(=O)O3)C,-6.4,286.28,21,3.1,0,5,65.11,3,0,-0.3048
+Chlorogenic acid,Cajanus cajan,1794427,C1[C@H]([C@H]([C@@H](C[C@@]1(C(=O)O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O,-7.5,354.31,25,-0.65,6,8,164.75,4,1,-0.3
+Biochanin A,Cajanus cajan,5280373,COC1=CC=C(C=C1)C2=COC3=CC(=CC(=C3C2=O)O)O,-6.2,284.27,21,2.88,2,5,79.9,2,0,-0.2952
+Auraptene,Zanthoxylum chalybeum,1550607,CC(=CCC/C(=C/COC1=CC2=C(C=C1)C=CC(=O)O2)/C)C,-6.3,298.38,22,4.86,0,3,39.44,6,0,-0.2864
+Skimmianine,Zanthoxylum chalybeum,6760,COC1=C(C2=C(C=C1)C(=C3C=COC3=N2)OC)OC,-5.4,259.26,19,3.01,0,5,53.72,3,0,-0.2842
+Zanthoxyline,Zanthoxylum chalybeum,179640,COC1=C(C=CC2=C3C=CC4=CC5=C(C=C4C3=NC=C21)OCO5)O,-6.7,319.32,24,3.98,1,5,60.81,1,0,-0.2792
+Vitexin,Cajanus cajan,5280441,C1=CC(=CC=C1C2=CC(=O)C3=C(O2)C(=C(C=C3O)O)[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O,-8.6,432.38,31,0.09,7,10,181.05,3,1,-0.2774
+Longistylin C,Cajanus cajan,6446720,CC(=CCC1=C(C=C(C=C1OC)O)/C=C/C2=CC=CC=C2)C,-6.1,294.39,22,5.08,1,2,29.46,5,1,-0.2773
+Fagaridine,Zanthoxylum chalybeum,177893,C[N+]1=C2C(=C3C=CC(=C(C3=C1)O)OC)C=CC4=CC5=C(C=C42)OCO5,-6.9,334.35,25,3.41,1,4,51.8,1,0,-0.276
+Orientin,Cajanus cajan,5281675,C1=CC(=C(C=C1C2=CC(=O)C3=C(O2)C(=C(C=C3O)O)[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O)O,-8.8,448.38,32,-0.2,8,11,201.28,3,2,-0.275
+Nitidine,Zanthoxylum chalybeum,4501,C[N+]1=CC2=CC(=C(C=C2C3=C1C4=CC5=C(C=C4C=C3)OCO5)OC)OC,-7.0,348.38,26,3.72,0,4,40.8,2,0,-0.2692
+Sesamin,Zanthoxylum chalybeum,72307,C1[C@H]2[C@H](CO[C@@H]2C3=CC4=C(C=C3)OCO4)[C@H](O1)C5=CC6=C(C=C5)OCO6,-6.9,354.36,26,3.22,0,6,55.38,2,0,-0.2654
+Longistylin A,Cajanus cajan,9900754,CC(=CCC1=C(C=C(C=C1OC)/C=C/C2=CC=CC=C2)O)C,-5.7,294.39,22,5.08,1,2,29.46,5,1,-0.2591
+Berberine,Zanthoxylum chalybeum,2353,COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC,-6.3,336.37,25,3.1,0,4,40.8,2,0,-0.252
+Magnoflorine,Zanthoxylum chalybeum,73337,C[N+]1(CCC2=CC(=C(C3=C2[C@@H]1CC4=C3C(=C(C=C4)OC)O)O)OC)C,-6.2,342.42,25,3.01,2,4,58.92,2,0,-0.248
+Cajaninstilbene acid,Cajanus cajan,9819225,CC(=CCC1=C(C=C(C(=C1O)C(=O)O)/C=C/C2=CC=CC=C2)OC)C,-6.1,338.4,25,4.78,2,3,66.76,6,0,-0.244
+Chelerythrine,Zanthoxylum chalybeum,2703,C[N+]1=C2C(=C3C=CC(=C(C3=C1)OC)OC)C=CC4=CC5=C(C=C42)OCO5,-6.3,348.38,26,3.72,0,4,40.8,2,0,-0.2423
+Rutin,Cajanus cajan,5280805,C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=C(OC4=CC(=CC(=C4C3=O)O)O)C5=CC(=C(C=C5)O)O)O)O)O)O)O)O,-8.3,610.52,43,-1.69,10,16,269.43,6,3,-0.193

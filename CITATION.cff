@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the associated paper and this repository."
+title: "Natural BCL11A Inhibitors for HbF Reactivation: docking and ADMET dataset"
+abstract: >-
+  Molecular docking, physicochemical descriptor and ADMET dataset for 40 phytochemicals from
+  Cajanus cajan and Zanthoxylum chalybeum screened against BCL11A, the master transcriptional
+  repressor of fetal haemoglobin, as candidate leads for HbF reactivation in sickle cell disease.
+type: dataset
+license: CC-BY-4.0
+keywords:
+  - sickle cell disease
+  - fetal hemoglobin
+  - BCL11A
+  - molecular docking
+  - natural products
+  - Cajanus cajan
+  - Zanthoxylum chalybeum
+  - ADMET
+  - computational drug discovery
+authors:
+  - family-names: Ayandiran
+    given-names: Abdul-Waliyy Onaopemipo
+    orcid: "https://orcid.org/0009-0008-1530-1726"
+references:
+  - type: conference-paper
+    title: >-
+      Natural BCL11A Inhibitors for HbF Reactivation: A Computational Drug-Discovery Screen of
+      African Medicinal Plants for Fetal Hemoglobin-Inducing Leads
+    year: 2026
+    conference:
+      name: Sickle Cell Disease African Scientific Symposium 2026
+      city: Ilorin
+      country: NG
+    url: "https://www.researchgate.net/publication/411116150_Natural_BCL11A_Inhibitors_for_HbF_Reactivation_A_Computational_Drug-Discovery_Screen_of_African_Medicinal_Plants_for_Fetal_Hemoglobin-Inducing_Leads"
+    authors:
+      - family-names: Adebiyi
+        given-names: Abdulmuiz Oluwatobi
+        orcid: "https://orcid.org/0009-0003-8004-0837"
+      - family-names: Abdulrauf
+        given-names: Aisha
+      - family-names: Ayandiran
+        given-names: Abdul-Waliyy Onaopemipo
+        orcid: "https://orcid.org/0009-0008-1530-1726"
+      - family-names: Kamaldeen
+        given-names: Kabirat
+      - family-names: Amoo
+        given-names: Hammed Ayomide
